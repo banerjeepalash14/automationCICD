@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="googlesearch" parallel="tests" thread-count="2">
+    <test name="search">
+        <parameter name="browser" value="chrome">
+        </parameter>
+        <classes>
+            <class name="automationpratice2.paralleltest"></class>
+        </classes>
+    </test>
+    <test name="search1">
+        <parameter name="browser" value="firefox">
+        </parameter>
+        <classes>
+            <class name="automationpratice2.paralleltest"></class>
+        </classes>
+    </test>
+</suite>
+
